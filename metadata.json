@@ -1,0 +1,6 @@
+{
+  "name": "PlayMint",
+  "description": "Free mobile-friendly puzzle games and educational brain quizzes built for fast, secure, and policy-compliant web entertainment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
